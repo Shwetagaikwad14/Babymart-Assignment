@@ -1,0 +1,33 @@
+body { font-family: 'Poppins', sans-serif; }
+
+.text-pink { color: #f48fb1; }
+
+.hero {
+background:#fde4ec;
+padding:80px 0;
+}
+
+.category {
+background:#fff;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.product-card {
+background:#fff;
+padding:15px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+width:100%;
+border-radius:10px;
+}
+
+.footer a {
+color:#ccc;
+text-decoration:none;
+}
